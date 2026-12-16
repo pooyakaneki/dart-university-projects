@@ -1,6 +1,6 @@
 content = """import 'dart:io';
 
-void main() {
+void main()  {
   stdout.write('نام: ');
   String name = stdin.readLineSync() ?? '';
 
