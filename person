@@ -1,0 +1,26 @@
+content = """import 'dart:io';
+
+void main() {
+  stdout.write('نام: ');
+  String name = stdin.readLineSync() ?? '';
+
+  stdout.write('نام خانوادگی: ');
+  String familyName = stdin.readLineSync() ?? '';
+
+  stdout.write('شماره: ');
+  String number = stdin.readLineSync() ?? '';
+
+  stdout.write('سن: ');
+  String age = stdin.readLineSync() ?? '';
+
+  print('\\n--- مشخصات فرد ---');
+  print('نام: $name');
+  print('نام خانوادگی: $familyName');
+  print('شماره: $number');
+  print('سن: $age');
+}
+"""
+path = "/mnt/data/person_info.dart"
+with open(path, "w", encoding="utf-8") as f:
+    f.write(content)
+print(path)
